@@ -1,0 +1,10 @@
+httpApi:
+  handler: src/Handler/Http/Api.handle
+  vpc: ${self:custom.vpc}
+  events:
+    - http:
+        method: any
+        path: /api/
+    - http:
+        method: any
+        path: /api/{proxy+}

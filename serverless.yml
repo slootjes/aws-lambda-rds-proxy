@@ -1,0 +1,33 @@
+service: aurora
+
+frameworkVersion: '3'
+configValidationMode: error
+
+plugins:
+  - serverless-prune-plugin
+  - serverless-esbuild
+
+provider:
+  name: aws
+  region: eu-west-1
+  runtime: nodejs22.x
+  architecture: arm64
+  deploymentMethod: direct
+  memorySize: 256
+  endpointType: REGIONAL
+  logRetentionInDays: 7
+  iam:
+    role:
+      statements: ${file(serverless/iam-role-statements.yml)}
+  apiGateway:
+    shouldStartNameWithService: true
+  environment: ${file(serverless/environment.yml)}
+
+custom: ${file(serverless/custom.yml)}
+
+package:
+  individually: true
+
+functions: ${file(./serverless/functions.yml)}
+
+resources: ${file(serverless/resources.yml)}

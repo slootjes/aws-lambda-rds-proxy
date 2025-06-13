@@ -1,0 +1,17 @@
+{
+  "type": "module",
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.109",
+    "@types/jsonwebtoken": "^9.0.1",
+    "@types/node": "^18.11.18",
+    "@types/pg": "^8.6.6",
+    "osls": "^3.51.1",
+    "serverless-esbuild": "^1.43.1",
+    "serverless-prune-plugin": "^2.0.1"
+  },
+  "dependencies": {
+    "@aws-sdk/rds-signer": "^3.828.0",
+    "lambda-api": "^1.0.1",
+    "pg": "^8.16.0"
+  }
+}

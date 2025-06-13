@@ -1,0 +1,18 @@
+stage: ${opt:stage, self:provider.stage}
+db:
+  database: postgres
+  user: postgres
+vpc:
+  securityGroupIds:
+    - !Ref LambdaSecurityGroup
+  subnetIds:
+    - !Ref PrivateSubnet1
+    - !Ref PrivateSubnet2
+prune:
+  automatic: true
+  number: 5
+serverlessTerminationProtection:
+  stages:
+    - production
+esbuild:
+  config: './esbuild.config.cjs'

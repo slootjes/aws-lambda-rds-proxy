@@ -1,0 +1,3 @@
+- ${file(serverless/resources/networking.yml)}
+- ${file(serverless/resources/rds.yml)}
+- ${file(serverless/resources/rds-proxy.yml)}

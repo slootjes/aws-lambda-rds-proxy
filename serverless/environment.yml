@@ -1,0 +1,8 @@
+STAGE: ${self:custom.stage}
+STACK: ${self:service}-${self:custom.stage}
+PGHOST:
+  Fn::GetAtt: [ DatabaseProxy, Endpoint ]
+PGPORT:
+  Fn::GetAtt: [ Database, Endpoint.Port ]
+PGUSER: ${self:custom.db.user}
+PGDATABASE: ${self:custom.db.database}
