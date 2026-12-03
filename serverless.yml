@@ -1,16 +1,15 @@
 service: aurora
 
-frameworkVersion: '3'
+frameworkVersion: '4'
 configValidationMode: error
 
 plugins:
-  - serverless-prune-plugin
   - serverless-esbuild
 
 provider:
   name: aws
   region: eu-west-1
-  runtime: nodejs22.x
+  runtime: nodejs24.x
   architecture: arm64
   deploymentMethod: direct
   memorySize: 256
@@ -22,6 +21,8 @@ provider:
   apiGateway:
     shouldStartNameWithService: true
   environment: ${file(serverless/environment.yml)}
+  pruneFunctionVersions:
+    number: 5
 
 custom: ${file(serverless/custom.yml)}
 

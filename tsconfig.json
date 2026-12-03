@@ -5,8 +5,8 @@
       "ES2020",
       "dom"
     ],
-    "module": "NodeNext",
-    "moduleResolution": "NodeNext",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
     "strict": true,
     "forceConsistentCasingInFileNames": true,
     "noImplicitReturns": true,

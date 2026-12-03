@@ -48,8 +48,8 @@ Resources:
       PreferredBackupWindow: 02:00-03:00
       PreferredMaintenanceWindow: Tue:03:00-Tue:04:00
       ServerlessV2ScalingConfiguration:
-        MinCapacity: 0
-        MaxCapacity: 1
+        MinCapacity: 0.5
+        MaxCapacity: 4
   DatabaseInstance1:
     Type: AWS::RDS::DBInstance
     Properties:
