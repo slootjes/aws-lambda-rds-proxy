@@ -37,7 +37,7 @@ Resources:
       ManageMasterUserPassword: True
       MasterUserSecret: { }
       Engine: aurora-postgresql
-      EngineVersion: 16.6
+      EngineVersion: 15.17
       Port: 5432
       StorageEncrypted: True
       EnableIAMDatabaseAuthentication: True
